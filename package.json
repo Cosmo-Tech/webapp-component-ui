@@ -105,5 +105,10 @@
     "react-number-format": "^5.4.5",
     "rfdc": "^1.4.1"
   },
+  "resolutions": {
+    "glob": "^14.0.8",
+    "tar": "^8.0.0",
+    "test-exclude/minimatch": "^11.0.8"
+  },
   "packageManager": "yarn@4.19.0"
 }
