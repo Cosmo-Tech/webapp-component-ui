@@ -93,7 +93,7 @@
     "@mui/x-date-pickers": "^8.29.6",
     "@mui/x-tree-view": "^8.29.3",
     "@superset-ui/embedded-sdk": "^0.3.0",
-    "ag-grid-community": "^35.3.1",
+    "ag-grid-community": "^37.0.0",
     "ag-grid-react": "^35.3.1",
     "cytoscape": "^3.35.0",
     "cytoscape-bubblesets": "^4.1.0",
