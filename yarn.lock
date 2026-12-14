@@ -4560,9 +4560,9 @@ __metadata:
   linkType: hard
 
 "cytoscape@npm:^3.35.0":
-  version: 3.35.0
-  resolution: "cytoscape@npm:3.35.0"
-  checksum: 10c0/2c93219056fe9e1fc4313b8d05a075e716a9d54347cda7a99521d1bfa53b1a60a6078edbdb7a26376402f74dad37505272cc4ba950a0881d6cc9e88db57f0624
+  version: 3.35.1
+  resolution: "cytoscape@npm:3.35.1"
+  checksum: 10c0/7549c64be204ea2891c4c712d0aca4c28696de4dff6572c3bbf7500409ab25aa4eb54388c27dadb9f27f87b439edae97b43d7979425e8b6293caf45108ce9376
   languageName: node
   linkType: hard
 
